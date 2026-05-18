@@ -1,0 +1,205 @@
+/* MOVE-Motorcycle Admin — shared styles */
+:root {
+  --move-primary: #4a6fa5;
+  --move-primary-dark: #3b5a87;
+  --move-primary-light: #6b8cbf;
+}
+
+body {
+  background-color: #f4f6f9;
+  font-family: 'Segoe UI', 'Sukhumvit Set', Tahoma, sans-serif;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-move {
+  background-color: var(--move-primary) !important;
+  padding: 0.4rem 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.navbar-move .nav-link,
+.navbar-move .navbar-brand {
+  color: #fff !important;
+}
+.navbar-move .navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.navbar-move .nav-link:hover {
+  background-color: rgba(0, 0, 0, 0.12);
+}
+.navbar-move .nav-link.active {
+  background-color: rgba(0, 0, 0, 0.18);
+  font-weight: 600;
+}
+.navbar-move .dropdown-menu {
+  border-top: 3px solid var(--move-primary);
+  margin-top: 0;
+  border-radius: 0 0 4px 4px;
+}
+.navbar-move .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #fff;
+}
+
+/* ---------- Page sections ---------- */
+.page-header {
+  background-color: var(--move-primary);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 4px 4px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.page-header h4,
+.page-header h5 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+.page-box {
+  background-color: #fff;
+  border: 1px solid #dee2e6;
+  border-top: none;
+  padding: 20px;
+  border-radius: 0 0 4px 4px;
+  margin-bottom: 20px;
+}
+
+/* ---------- Buttons ---------- */
+.btn-move {
+  background-color: var(--move-primary);
+  color: #fff;
+  border-color: var(--move-primary);
+}
+.btn-move:hover,
+.btn-move:focus {
+  background-color: var(--move-primary-dark);
+  color: #fff;
+  border-color: var(--move-primary-dark);
+}
+.btn-move-outline {
+  color: var(--move-primary);
+  border-color: var(--move-primary);
+  background-color: #fff;
+}
+.btn-move-outline:hover {
+  background-color: var(--move-primary);
+  color: #fff;
+}
+
+/* ---------- KPI cards ---------- */
+.kpi-card {
+  background: #fff;
+  border-left: 4px solid var(--move-primary);
+  padding: 18px 20px;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 92px;
+}
+.kpi-card .kpi-label {
+  color: #6c757d;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+.kpi-card .kpi-value {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #2c3e50;
+  line-height: 1.1;
+}
+.kpi-card .kpi-icon {
+  font-size: 2.2rem;
+  color: var(--move-primary);
+  opacity: 0.35;
+}
+
+/* ---------- Layout ---------- */
+.content-wrapper {
+  padding: 20px;
+  min-height: calc(100vh - 130px);
+}
+.main-footer {
+  background: #fff;
+  border-top: 1px solid #dee2e6;
+  padding: 12px 20px;
+  color: #6c757d;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+/* ---------- Tables ---------- */
+table.dataTable thead th {
+  background-color: var(--move-primary);
+  color: #fff;
+  border-color: var(--move-primary);
+}
+.table thead.move-thead th {
+  background-color: var(--move-primary);
+  color: #fff;
+  border-color: var(--move-primary);
+  font-weight: 500;
+}
+
+/* ---------- Forms ---------- */
+.form-control:focus {
+  border-color: var(--move-primary-light);
+  box-shadow: 0 0 0 0.2rem rgba(74, 111, 165, 0.18);
+}
+.form-section-title {
+  color: var(--move-primary);
+  font-weight: 600;
+  margin-top: 16px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+/* ---------- Login ---------- */
+.login-bg {
+  background: linear-gradient(135deg, #4a6fa5 0%, #2c4669 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.login-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 40px 36px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 400px;
+}
+.login-card .login-brand {
+  text-align: center;
+  margin-bottom: 28px;
+}
+.login-card .login-brand h2 {
+  color: var(--move-primary);
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0;
+}
+.login-card .login-brand small {
+  color: #6c757d;
+  letter-spacing: 1px;
+}
+
+/* ---------- Misc ---------- */
+.bg-move { background-color: var(--move-primary) !important; }
+.text-move { color: var(--move-primary) !important; }
+.border-move { border-color: var(--move-primary) !important; }
+
+.todo-banner {
+  background: #fff8e1;
+  border-left: 4px solid #ffb300;
+  padding: 16px 20px;
+  border-radius: 4px;
+  color: #6d4c00;
+}
